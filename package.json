@@ -1,0 +1,49 @@
+{
+  "name": "sentry-alert-worker",
+  "version": "1.0.0",
+  "private": true,
+  "keywords": [
+    "bun",
+    "cloudflare",
+    "discord",
+    "hono",
+    "sentry",
+    "serverless function",
+    "typescript",
+    "worker"
+  ],
+  "homepage": "https://github.com/haseakito/sentry-alert-worker",
+  "bugs": {
+    "url": "https://github.com/haseakito/sentry-alert-worker/issues"
+  },
+  "author": {
+    "name": "haseakito",
+    "url": "https://github.com/haseakito"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haseakito/sentry-alert-worker.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
+  },
+  "dependencies": {
+    "@hono/ua-blocker": "^0.1.29",
+    "@hono/valibot-validator": "^0.6.1",
+    "hono": "^4.12.18",
+    "valibot": "^1.4.0"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.49.0",
+    "oxlint": "^1.64.0",
+    "vitest": "^4.1.5",
+    "wrangler": "^4.4.0"
+  }
+}
